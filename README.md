@@ -1,13 +1,10 @@
 <div align="center">
 
-# Jeremy Djondo
-
-**MSci Computer Science with AI · University of Nottingham · London**
+<img src="banner.svg" alt="Jeremy Djondo, MSci Computer Science with AI" width="100%">
 
 Building ML projects from first principles and writing down what I learn.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-3c3836?style=flat-square&labelColor=282828)](https://linkedin.com/in/jeremydjondo)
-[![Email](https://img.shields.io/badge/Email-3c3836?style=flat-square&labelColor=282828)](mailto:djondojeremy@gmail.com)
 
 </div>
 
@@ -15,20 +12,18 @@ Building ML projects from first principles and writing down what I learn.
 
 ## About
 
-- Second-year MSci student, looking for ML / AI engineering internships for summer 2027
+- Second-year MSci student in London, looking for ML / AI engineering internships for summer 2027
 - Python first, with C and Java from coursework
 - Outside code: learning Korean and playing Super Smash Bros. Melee
 
 ## Projects
 
-**[vector-database](https://github.com/jewemys/vector-database)**
-A vector database built from scratch in Python: embeddings, cosine similarity, storage and a full retrieval-augmented generation loop. Compares sparse bag-of-words search with dense sentence-transformer search. On one query, sparse scored two documents 0.245 and 0.244, while dense separated them at 0.265 and 0.609.
+<p align="center">
+  <a href="https://github.com/jewemys/vector-database"><img src="https://github-readme-stats.vercel.app/api/pin/?username=jewemys&repo=vector-database&theme=gruvbox&hide_border=true&border_radius=0" alt="vector-database"></a>
+  <a href="https://github.com/jewemys/text-classifier-app"><img src="https://github-readme-stats.vercel.app/api/pin/?username=jewemys&repo=text-classifier-app&theme=gruvbox&hide_border=true&border_radius=0" alt="text-classifier-app"></a>
+</p>
 
-**[text-classifier-app](https://github.com/jewemys/text-classifier-app)**
-Classifies forum posts from four topics (20 Newsgroups). Benchmarks four scikit-learn models on TF-IDF features, with Logistic Regression best at 91.21% accuracy. [Live demo](https://jeremys-text-classifier.streamlit.app).
-
-**FIFA World Cup Predictor**
-Data cleaning with pandas and NumPy, exploratory analysis, and a comparison of linear and tree-based regression in scikit-learn, evaluated with R². <!-- add repo link here if it's public -->
+On one query, my vector database's sparse search scored two documents 0.245 and 0.244, while dense search separated them at 0.265 and 0.609. The text classifier benchmarks four scikit-learn models on TF-IDF, with Logistic Regression best at 91.21% accuracy ([live demo](https://jeremys-text-classifier.streamlit.app)).
 
 ## Experience
 
@@ -44,7 +39,6 @@ Preprocess data for PhD students so they can run optimisation and ML experiments
 ![pandas](https://img.shields.io/badge/pandas-3c3836?style=flat-square&logo=pandas&logoColor=d79921&labelColor=282828)
 ![NumPy](https://img.shields.io/badge/NumPy-3c3836?style=flat-square&logo=numpy&logoColor=d79921&labelColor=282828)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-3c3836?style=flat-square&logo=scikitlearn&logoColor=d79921&labelColor=282828)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-3c3836?style=flat-square&logo=plotly&logoColor=d79921&labelColor=282828)
 ![Jupyter](https://img.shields.io/badge/Jupyter-3c3836?style=flat-square&logo=jupyter&logoColor=d79921&labelColor=282828)
 ![Streamlit](https://img.shields.io/badge/Streamlit-3c3836?style=flat-square&logo=streamlit&logoColor=d79921&labelColor=282828)
 ![Git](https://img.shields.io/badge/Git-3c3836?style=flat-square&logo=git&logoColor=d79921&labelColor=282828)
@@ -52,4 +46,4 @@ Preprocess data for PhD students so they can run optimisation and ML experiments
 
 ## Next up
 
-SERN, if you know you know.
+Predicting public transport delays from weather and event data, then a recommendation system.
