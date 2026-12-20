@@ -25,6 +25,12 @@ Building ML projects from first principles and writing down what I learn.
 
 On one query, my vector database's sparse search scored two documents 0.245 and 0.244, while dense search separated them at 0.265 and 0.609. The text classifier benchmarks four scikit-learn models on TF-IDF, with Logistic Regression best at 91.21% accuracy ([live demo](https://jeremys-text-classifier.streamlit.app)).
 
+## Activity
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=jewemys&background=282828&border=504945&stroke=504945&ring=d79921&fire=fe8019&currStreakNum=ebdbb2&sideNums=ebdbb2&currStreakLabel=fabd2f&sideLabels=a89984&dates=928374&border_radius=0" alt="GitHub streak">
+</p>
+
 ## Experience
 
 **ML Intern, Fujitsu** · Remote, Jun–Jul 2024
